@@ -1,0 +1,7 @@
+{
+  "name": "Khrismir Fish Market & POS",
+  "description": "Sistema de gestão inteligente para a peixaria Khrismir no Lubango, Huíla. Inclui PDV, catálogo online e conformidade AGT.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
